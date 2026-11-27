@@ -161,3 +161,7 @@ Emoji:
     Markup : Code appears between colons :EMOJICODE:
 
 :mask:
+
+My Info
+Ranchida Palavichai
+682115039
